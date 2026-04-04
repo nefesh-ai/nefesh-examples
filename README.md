@@ -10,7 +10,8 @@ Get a free API key at [nefesh.ai/signup](https://nefesh.ai/signup) (1,000 calls/
 
 | Example | Language | Description |
 |---|---|---|
-| [curl/](curl/) | Shell | Basic API calls with curl |
+| [curl/ingest.sh](curl/ingest.sh) | Shell | API calls: ingest, state, history, triggers |
+| [curl/gateway.sh](curl/gateway.sh) | Shell | Gateway: Device Registry, 3 integration modes |
 | [python/](python/) | Python | Ingest, state, history, triggers |
 | [javascript/](javascript/) | JavaScript | Fetch-based integration |
 
@@ -34,6 +35,8 @@ curl https://api.nefesh.ai/v1/state?session_id=test \
 - [Quick Start](https://nefesh.ai/docs/quickstart)
 - [State Mapping](https://nefesh.ai/docs/states)
 - [MCP + A2A](https://github.com/nefesh-ai/nefesh-mcp-server)
+- [Gateway](https://github.com/nefesh-ai/nefesh-gateway)
+- [CLI](https://github.com/nefesh-ai/nefesh-cli)
 
 ## License
 
