@@ -12,8 +12,10 @@ Get a free API key at [nefesh.ai/signup](https://nefesh.ai/signup) (1,000 calls/
 |---|---|---|
 | [curl/ingest.sh](curl/ingest.sh) | Shell | API calls: ingest, state, history, triggers |
 | [curl/gateway.sh](curl/gateway.sh) | Shell | Gateway: Device Registry, 3 integration modes |
-| [python/](python/) | Python | Ingest, state, history, triggers |
-| [javascript/](javascript/) | JavaScript | Fetch-based integration |
+| [python/ingest.py](python/ingest.py) | Python | Ingest, state, history, triggers |
+| [python/gateway.py](python/gateway.py) | Python | Gateway: Device Registry, 3 integration modes |
+| [javascript/ingest.mjs](javascript/ingest.mjs) | JavaScript | Fetch-based API integration |
+| [javascript/gateway.mjs](javascript/gateway.mjs) | JavaScript | Gateway: Device Registry, 3 integration modes |
 
 ## Quick start
 
